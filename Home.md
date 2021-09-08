@@ -13,3 +13,9 @@ Currently, our priority is to create the main gameplay features and we might add
  
 Do you have to create scenarios in addition to designing the main game?
 Yes, we will create around 20 different scenarios, 10 of which will be randomly presented to the user. We will need to balance the cards and the cybersecurity threat to create an enjoyable, fair, but still challenging experience to the player.
+
+**Prototype Scope:**
+The user will given 5 random cards and will be presented with a random scenario chosen from a list of 20 possible attacks. After the back-end of the cards is developed, the scenarios will be able to be randomized. The project is currently hard-coded and does not allow for this feature. 
+
+**Tech Stack:**
+Unity
