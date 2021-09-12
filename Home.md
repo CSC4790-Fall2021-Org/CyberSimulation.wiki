@@ -9,6 +9,7 @@ Welcome to the CyberSimulation wiki!
    * Each team member needs to be testing their portion of the project and using optimal coding techniques
 
 **Modelstorming Diagrams:**
+![](https://cdn.discordapp.com/attachments/831271218119311440/886715652784664606/Screen_Shot_2021-09-12_at_4.50.24_PM.png)
 
 **Feedback Responses:**
 * Will this game teach you about cybersecurity?
