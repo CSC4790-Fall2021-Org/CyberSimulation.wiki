@@ -8,7 +8,7 @@ Welcome to the CyberSimulation wiki!
 * Poor performance - once the project is ready for testing, the testers need to ensure a good user experience, otherwise the final product will not be usable
    * Each team member needs to be testing their portion of the project and using optimal coding techniques
 
-**Modelstorming Diagrams:**
+**Modelstorming Diagram:**
 ![](https://cdn.discordapp.com/attachments/831271218119311440/886715652784664606/Screen_Shot_2021-09-12_at_4.50.24_PM.png)
 
 **Feedback Responses:**
