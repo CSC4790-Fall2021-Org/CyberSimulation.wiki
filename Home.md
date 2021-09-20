@@ -26,3 +26,10 @@ The user will given 5 random cards and will be presented with a random scenario 
 
 **Tech Stack:**
 Unity
+
+**Release 1 Retrospective:**
+* What went well?
+    * Our scope was feasible and we were able to successfully accomplish our goal within the allotted time.
+    * The release 1 demo was positively received by the class and we were able to provide clarifications about the direction of our project.
+* What could be improved?
+    * We could have expanded our scope to include completing more work on our project; we finished our release 1 goal relatively early.
