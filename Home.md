@@ -1,10 +1,12 @@
 Welcome to the CyberSimulation wiki!
 
 **Test Scenarios:**
-| Command | Description |
+| Test | Expected Result | Result
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 **Risks & Mitigation Plans:**
 * Malicious individuals stealing our user’s stored personal information when they are playing our game
