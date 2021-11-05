@@ -2,11 +2,8 @@ Welcome to the CyberSimulation wiki!
 
 **Test Scenarios:**
 | Test | Expected Result | Result
-| --- | --- |
+| --- | --- | --- |
 | Click "shuffle cards | New scenario request sent | Success |
-|  |  |
-|  |  |
-|  |  |
 
 **Risks & Mitigation Plans:**
 * Malicious individuals stealing our user’s stored personal information when they are playing our game
