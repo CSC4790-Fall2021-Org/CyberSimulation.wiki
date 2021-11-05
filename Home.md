@@ -4,9 +4,12 @@ Welcome to the CyberSimulation wiki!
 | Test | Expected Result | Result
 | --- | --- | --- |
 | Click "shuffle cards" | New scenario request sent | Success |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| User selects dialogue option | Entry sent to backend | Success |
+| User Selects Card | Respective money subtracted from total | Success |
+| User Selects Card | card GameObject removed from scene and added to Used Cards array | Success |
+| Click end round button | Cards removed from scene | Failure |
+| Click end round button | Round summary results displayed | Failure |
+| Click end round button | Day counter incremented | Failure |
 
 
 **Risks & Mitigation Plans:**
