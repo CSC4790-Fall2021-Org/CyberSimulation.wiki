@@ -3,7 +3,7 @@ Welcome to the CyberSimulation wiki!
 **Test Scenarios:**
 | Test | Expected Result | Result
 | --- | --- |
-|  |  |
+| Click "shuffle cards | New scenario request sent | Success |
 |  |  |
 |  |  |
 |  |  |
