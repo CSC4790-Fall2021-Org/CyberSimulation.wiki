@@ -10,6 +10,7 @@ Welcome to the CyberSimulation wiki!
 | Click end round button | Cards removed from scene | Failure |
 | Click end round button | Round summary results displayed | Failure |
 | Click end round button | Day counter incremented | Failure |
+| New game started | random scenario pulled from csv | Failure |
 
 
 **Risks & Mitigation Plans:**
