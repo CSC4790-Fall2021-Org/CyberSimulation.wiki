@@ -10,9 +10,9 @@ Welcome to the CyberSimulation wiki!
 | User Selects Card | card GameObject removed from scene and parent set to null | Success |
 | User Selects Card | card's name added to usedCards array | Success |
 | Click end round button | Cards removed from scene and added back to list | Success |
-| Click end round button | Round summary results displayed | Failure |
-| Click end round button | Day counter incremented | Failure |
-| New game started | random scenario pulled from csv | Failure |
+| Click end round button | Round summary results displayed | Success |
+| Click end round button | Day counter incremented | Success |
+| New game started | random scenario pulled from csv | Success |
 
 
 **Risks & Mitigation Plans:**
